@@ -23,9 +23,21 @@ Note: you don't need .net if you don't plan on generating it.
 
 ### To run locally
 ## Go
-- pulumi login --local
-- pulumi new go
-- pulumi stack
-- pulumi plugin install -f <path_to_binary>
-- pulumi up
+Inside pulumi-ionoscloud directory
+* cd provider/
+* go mod tidy
+* go mod vendor
+* cd ..
+* make provider
+* use the binary (pulumi-resource-ionoscloud) created in the bin folder
+
+Inside pulumi test directory
+* pulumi login --local
+* pulumi new go
+* add the module in go.mod as github.com/ionos-cloud/pulumi-ionoscloud/sdk and use replace to use the local version
+* go mod tidy
+* go mod vendor
+* pulumi stack
+* pulumi plugin install resource ionoscloud v0.1.0 -f pulumi-resource-ionoscloud
+* pulumi up
 
