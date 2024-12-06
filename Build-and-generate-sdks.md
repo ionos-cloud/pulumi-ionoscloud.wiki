@@ -42,5 +42,5 @@ Inside pulumi test directory
 * pulumi up
 
 After changes, you might need to re-install the plugin to get the new changes:
-pulumi plugin ls
-pulumi plugin rm resource ionoscloud
+* pulumi plugin ls
+* pulumi plugin rm resource ionoscloud
