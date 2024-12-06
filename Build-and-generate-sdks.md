@@ -38,6 +38,9 @@ Inside pulumi test directory
 * go mod tidy
 * go mod vendor
 * pulumi stack
-* pulumi plugin install resource ionoscloud v0.1.0 -f pulumi-resource-ionoscloud
+* pulumi plugin install resource ionoscloud v0.1.0 -f bin/pulumi-resource-ionoscloud
 * pulumi up
 
+After changes, you might need to re-install the plugin to get the new changes:
+pulumi plugin ls
+pulumi plugin rm resource ionoscloud
