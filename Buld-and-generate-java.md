@@ -1,15 +1,15 @@
 Generation:
-cd provider && go mod tidy && cd -
-make tfgen
-make generate_java
+* cd provider && go mod tidy && cd -
+* make tfgen
+* make generate_java
 
-Createa a java pulumi project
-pulumi new java
-mvn install
+* Createa a java pulumi project
+* pulumi new java
+* mvn install
 
 
-build gradle jar locally
-Add to local project:
+* build gradle jar locally
+* Add to local project:
         <dependency>
             <groupId>com.pulumi.ionoscloud</groupId>
             <artifactId>sample</artifactId>
@@ -17,6 +17,6 @@ Add to local project:
             <scope>system</scope>
             <systemPath>path_to_local.jar</systemPath>
         </dependency>
-maven sync dependencies
-pulumi package add   /bin/pulumi-resource-ionoscloud 
-pulumi up
+* maven sync dependencies
+* pulumi package add   /bin/pulumi-resource-ionoscloud 
+* pulumi up
