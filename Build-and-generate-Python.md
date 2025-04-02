@@ -9,7 +9,7 @@ Create new pulumi project and add ionoscloud plugin:
 Install Python SDK:
 
 *  `echo ../pulumi-ionoscloud/sdk/python >> requirements.txt`  add the location of the generated sdk in the requirements.txt file
-* `source venv/bin/activate` and `python -m pip install -r requirements.txt` or `pulumi install` (make sure the python in the venv is the correct version, otherwise create a new venv, python3.11 -m venv venv)
+* `source venv/bin/activate` and `python -m pip install -r requirements.txt` or `pulumi install` (make sure the python in the venv is the correct version, otherwise you can recreate it, python3.11 -m venv venv)
 
 Apply configuration:
 * `pulumi up`
