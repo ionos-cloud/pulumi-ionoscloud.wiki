@@ -1,7 +1,5 @@
 Generation:
-* cd provider && go mod tidy && cd -
-* make tfgen
-* make build_dotnet
+* make tfgen build_dotnet
 
 * Createa a csharp pulumi project
 * pulumi new csharp
