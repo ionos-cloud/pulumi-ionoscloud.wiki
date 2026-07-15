@@ -1,1 +1,1 @@
-Realeses should be made by pushing a tag instead of created a github release with a new tag, as the diff between versions check the latest release and using the second method will result in a null diff
+Releases should be made by pushing a tag instead of created a github release with a new tag, as the diff between versions check the latest release and using the second method will result in a null diff
